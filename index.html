@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>To Do List</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,
+  <svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'>
+    <text y='0.9em' font-size='90'>✅</text>
+  </svg>"
+    />
+  </head>
+  <body>
+    <div class="container">
+      <header class="header">
+        <h1>My To Do List</h1>
+        <button id="dark-toggle" class="toggle" aria-pressed="false">
+          🌙 Dark Mode
+        </button>
+      </header>
+
+      <ul id="task-list" aria-live="polite"></ul>
+
+      <form id="task-form" autocomplete="off">
+        <input
+          id="new-task"
+          type="text"
+          placeholder="Add a new task..."
+          aria-label="New task"
+        />
+        <button type="submit" class="btn add">➕ Add</button>
+        <button type="button" id="clear-completed" class="btn clear">
+          🧹 Clear Completed
+        </button>
+      </form>
+
+      <p id="task-counter">0 tasks left</p>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
